@@ -1,12 +1,14 @@
 # Quill Native
 
+> **This project has moved to Otso.** This repository is archived and no longer maintained.
+
 Native Micropub clients. Sign in with your own website and post to it. Based on the features of [Aaron Parecki’s Quill](https://github.com/aaronpk/Quill).
 
 | Folder | What | Status |
 |---|---|---|
 | [`ios/`](ios/) | iPhone and iPad app (SwiftUI), its share extension, and the `QuillCore` Swift package | In use |
 | [`android/`](android/) | Android app (Kotlin, Jetpack Compose) and its `core` Kotlin library | Early scaffold |
-| [`docs/`](docs/) | Website at [caseyg.github.io/quill-native](https://caseyg.github.io/quill-native/), also the IndieAuth client ID page | Live |
+| [`docs/`](docs/) | Former website and IndieAuth client ID page (no longer published) | Retired |
 
 Both apps talk to the same Micropub, IndieAuth and GitHub APIs and should send the same requests. When a request changes in one, change the other to match. `QuillCore` on iOS is the reference.
 
