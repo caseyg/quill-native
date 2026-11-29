@@ -1,6 +1,6 @@
 # Quill Native
 
-> **This project has moved to Otso.** This repository is archived and no longer maintained.
+> **This project has moved to [Otso](https://www.otso.run/)** ([github.com/otso-run/otso](https://github.com/otso-run/otso)). This repository is archived and no longer maintained.
 
 Native Micropub clients. Sign in with your own website and post to it. Based on the features of [Aaron Parecki’s Quill](https://github.com/aaronpk/Quill).
 
